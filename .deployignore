@@ -39,6 +39,12 @@ composer.lock
 LICENSE
 README.md
 
+# The design the site is built from: the handoff package in design/handoff, and what the design
+# tools keep beside it. It is tracked so that the build finds it in the clone, and it is no part of
+# the site.
+design
+design/**
+
 # Agent context files team51-cli copies into every new project repository.
 AGENTS.md
 CLAUDE.md
