@@ -399,7 +399,7 @@ tests/.cache/
 .wp-env*.override.json
 # The design: design/handoff/ is tracked. What a Figma file was read into is large and nothing
 # reads it again, and the Figma file itself stays out of the repository.
-design/extract/
+/design/extract/
 *.fig
 
 ### Secret material ###
