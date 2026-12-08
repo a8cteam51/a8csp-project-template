@@ -36,6 +36,10 @@ body {
   font-family: var(--wp--preset--font-family--system);
   font-size: var(--wp--preset--font-size--medium);
   line-height: 1.6;
+  font-synthesis: none;
+  text-rendering: geometricprecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 h1,
