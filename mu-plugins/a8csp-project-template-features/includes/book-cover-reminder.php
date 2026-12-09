@@ -10,7 +10,9 @@
  * and its built counterparts, `assets/js/build/book-cover-reminder.js` and
  * `assets/js/build/book-cover-reminder.asset.php`; delete the `build:features:scripts` and
  * `start:features:scripts` npm scripts (with no `build:features:*` script left, also drop
- * `build:features:**` from `build` and `start:features:**` from `start`); and delete
+ * `build:features:**` from `build` and `start:features:**` from `start`); delete the
+ * `@wordpress/components`, `@wordpress/data`, `@wordpress/editor` and `@wordpress/plugins`
+ * devDependencies that nothing else imports, then run `npm install`; and delete
  * `test_book_cover_reminder_enqueues_on_the_book_editor_screen`,
  * `test_book_cover_reminder_metadata_comes_from_generated_asset_file`, the cover-reminder
  * dequeue and the `current_screen` reset in `tearDown()`, and `set_editor_screen()` from
