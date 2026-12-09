@@ -11,6 +11,8 @@ This repository is the `wp-content` for EXAMPLE_REPO_NAME: the theme owns how th
 | `plugins/` | Tracked exceptions only; everything else there is installed, not tracked. |
 | `design/` | The design the site is built from. `design/handoff/` is the handoff package (`DESIGN.md`, `decisions.md`, `views.md` and the pages in `source/`). Empty until the site has one. Tracked, never deployed. |
 
+`mu-plugins/mu-loader.php` loads only `mu-plugins/EXAMPLE_REPO_SLUG-*` directories, so name new mu-plugins that way; anything else there belongs to the host or a local tool.
+
 ## Deploy
 
 `trunk` deploys to production; `develop` deploys to staging.
