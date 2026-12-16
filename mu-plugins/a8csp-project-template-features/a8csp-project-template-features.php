@@ -10,7 +10,7 @@
  * Plugin Name:             A8CSP Project Template Features
  * Description:             Houses the custom functionality that makes this site more than a WordPress theme — the features that outlive any redesign.
  * Version:                 1.0.0
- * Requires at least:       7.1
+ * Requires at least:       7.2
  * Requires PHP:            8.5
  * Author:                  A8C Special Projects
  * Author URI:              https://specialprojects.automattic.com/
