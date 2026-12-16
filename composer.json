@@ -38,7 +38,7 @@
     "phpcompatibility/phpcompatibility-paragonie": "^2@alpha",
 
     "phpunit/phpunit": "^13",
-    "wp-cli/i18n-command": "^2",
+    "wp-cli/i18n-command": "^3",
 
     "composer/installers": "^2",
     "roave/security-advisories": "dev-latest"
